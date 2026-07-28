@@ -40,7 +40,7 @@ Full detail — including Core Technologies, Frameworks & Standards, and Organiz
 
 ## Author
 
-[Your Name] — GRC Analyst | [LinkedIn] | [Portfolio site]
+[ODUNLAMI BABAJIDE] — GRC Analyst | [www.linkedin.com/in/odunlamibabajide] | [https://odunlamibabajide.github.io/]
 
 ---
 *This is a demonstration project using a fictional company. It is not an actual audit and does not represent a real SOC 2 examination.*
